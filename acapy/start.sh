@@ -3,7 +3,8 @@
 set -euxo pipefail
 
 if [[ -z "$MEDIATOR_URL" ]]; then
-    MEDIATOR_URL=$(curl -s http://ngrok:4040/api/tunnels | jq -r '[.tunnels[] | select(.proto == "https")][0].public_url')
+    echo "ERROR: MEDIATOR_URL is not set. Please set it in .env file or environment variable."
+    exit 1
 fi
 
 echo "Starting agent with endpoint(s): ${MEDIATOR_URL} wss://${MEDIATOR_URL#*://*}"
