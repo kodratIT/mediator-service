@@ -7,7 +7,7 @@ authors = ["Jason Sherman <tools@usingtechnolo.gy>"]
 [tool.poetry.dependencies]
 python = "^3.9"
 locust = "^2.15.1"
-Random-Word = "^1.0.11"
+Random-Word = "^1.0.13"
 poetry-dotenv-plugin = "^0.1.0"
 
 [tool.poetry.dev-dependencies]
